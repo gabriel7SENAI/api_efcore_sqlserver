@@ -1,0 +1,6 @@
+@aula_11_06_HostAddress = http://localhost:5206
+
+GET {{aula_11_06_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
